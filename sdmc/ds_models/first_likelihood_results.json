@@ -1,0 +1,40 @@
+{
+  "status": "local numerical replay of retained scripts, not a GitHub Actions run",
+  "model": "DS-MODEL2",
+  "background": {
+    "H0": 73.19725389546433,
+    "R_s_Mpc": 14554.953774533586,
+    "d": 3.3636667768753092,
+    "Omega_g": 0.23463087932111948,
+    "Omega_v": 0.663359225764616,
+    "Omega_X": 0.7242109335235043,
+    "d_exp": -0.06085170775888826,
+    "q": -0.03042585387944413,
+    "zstar_comparison": 1090.2,
+    "rs_Mpc": 134.99487175893535,
+    "DM_Mpc": 12938.03767358303,
+    "theta100": 1.0433952595034466,
+    "age_Gyr": 12.152865866144316
+  },
+  "bao": {
+    "dataset": "DESI DR2 ALL_GCcomb; covariance verified against CobayaSampler/bao_data",
+    "optics": "DM=DC",
+    "ruler": "free positive inverse drag horizon profiled, not physical drag calculation",
+    "n_data": 13,
+    "conditional_dof": 12,
+    "chi2": 187.56957930816733,
+    "rd_Mpc": 126.96338372445894,
+    "local021_flat_control": {
+      "chi2": 10.336971210801247,
+      "rd_Mpc": 147.86885755345693
+    },
+    "conditional_drag_redshift_diagnostic": {
+      "z_drag": 1059.94,
+      "rd_Mpc": 137.32586997483017,
+      "chi2": 928.6853166679439
+    }
+  },
+  "original_DS_MODEL": "not tested: continuous original transfer closure unrecovered",
+  "full_CMB": "not tested: native perturbation and recombination/visibility closure not implemented",
+  "growth": "deferred by user"
+}
