@@ -1,5 +1,5 @@
 {
-  "status": "local numerical replay of retained scripts, not a GitHub Actions run",
+  "status": "Archived sharp-coasting comparator only; not a native forward DS-MODEL2 likelihood. Previous numbers preserved as diagnostic.",
   "model": "DS-MODEL2",
   "background": {
     "H0": 73.19725389546433,
@@ -36,5 +36,16 @@
   },
   "original_DS_MODEL": "not tested: continuous original transfer closure unrecovered",
   "full_CMB": "not tested: native perturbation and recombination/visibility closure not implemented",
-  "growth": "deferred by user"
+  "growth": "deferred by user",
+  "coasting_audit": {
+    "z_handoff": 2.5897245573090606,
+    "q_before": 0.5005128445068561,
+    "q_imposed_after": 0,
+    "activation_before": 0.002952,
+    "activation_prime_before": 0,
+    "activation_prime_imposed_after": 1.1152387263575072,
+    "reason": "Imposed H=72.954/a, not derived from native constitutive evolution.",
+    "forward_solver": "DS_MODEL2_continuous.py",
+    "forward_status": "Early regression executed successfully; missing native pre-reversal allocation law; no native full likelihood."
+  }
 }
